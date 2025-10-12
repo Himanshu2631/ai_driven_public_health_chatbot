@@ -79,7 +79,7 @@ const Chatbot = () => {
     const input = userInput.toLowerCase()
 
     if (input.includes("fever") || input.includes("temperature")) {
-      return "I understand you're experiencing fever. This could be a sign of infection. Please monitor your temperature and consider these steps: 1) Rest and stay hydrated 2) Take paracetamol if needed 3) If fever persists above 102°F or you have difficulty breathing, please contact an ASHA worker immediately."
+      return "I understand you're experiencing fever. This could be a sign of infection. Please monitor your temperature and consider these steps: 1) Rest and stay hydrated 2) If fever persists above 102°F or you have difficulty breathing, please contact an ASHA worker immediately."
     }
 
     if (input.includes("cough") || input.includes("cold")) {
@@ -92,6 +92,9 @@ const Chatbot = () => {
 
     if (input.includes("emergency") || input.includes("urgent")) {
       return "This sounds like an emergency situation. I'm connecting you with the nearest ASHA worker immediately. In the meantime, if this is life-threatening, please call 108 (emergency services) right away."
+    }
+    if(input.includes("बुखार")) || input.includes("तापमान")) {
+      return "मैं समझता हूं कि आपको बुखार आ रहा है। यह संक्रमण का संकेत हो सकता है. कृपया अपने तापमान की निगरानी करें और इन चरणों पर विचार करें: 1) आराम करें और हाइड्रेटेड रहें 2) यदि बुखार 102°F से ऊपर बना रहता है या आपको सांस लेने में कठिनाई होती है, तो कृपया तुरंत आशा कार्यकर्ता से संपर्क करें"
     }
 
     return "Thank you for sharing your symptoms. Based on what you've told me, I recommend monitoring your condition closely. If symptoms worsen or you're concerned, please don't hesitate to contact your local ASHA worker or healthcare provider. Is there anything specific you'd like to know more about?"
